@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ibrohim7us-byte.github.io/diloraxon_uzi77/sitemap.xml
